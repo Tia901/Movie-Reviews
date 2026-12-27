@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign In</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+        rel="stylesheet"
+    > 
+    
+</head>
+
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html">
+                <img src="" alt="" class="navlogo">
+            </a>
+            <div class="navmenu" id="navmenu">
+                <ul class="navlist">
+                    <li class="navitem">
+                        <a href="index.html" class="navlink">Home</a>
+                    </li>
+
+                     <li class="navitem">
+                        <a href="movies.html" class="navlink">Movies</a>
+                    </li>
+
+                     <li class="navitem">
+                        <a href="sign.html" class="navlink-active">Sign up</a>
+                    </li>
+
+                     <li class="navitem">
+                        <a href="contact.html" class="navlink">Contact us</a>
+                    </li>
+                </ul>
+                
+            </div>
+            <div class="navbtns">
+                
+                
+                
+                <form action="" class="searchform" id="search">
+                    <input type="text" placeholder="Search for a movie.." class="searchinput" id="searchinput">
+                    <button type="submit" class="searchbtn">
+                        <i class="ri-search-line"></i>
+                    </button>
+                </form>
+
+            </div>
+        </nav>
+    </header>
+
+    <section class="signin-section">
+
+        <div class="signin-container">
+
+            <a href="index.html" class="signin-logo">
+                Movie Reviews
+            </a>
+
+            <h1>Create an Account!</h1>
+
+            <p class="signin-text">
+                Sign up to start exploring and reviewing movies.
+            </p>
+
+            <form id="signup-form">
+                <div class="signin-input">
+                    <label for="name">Full Name</label>
+                    <input
+                    type="text"id="name"placeholder="Enter your name"required>
+                </div>
+                <div class="signin-input">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="signin-input">
+                    <label for="password">Password</label>
+
+                    <div class="password-box">
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <i class="ri-eye-line" id="toggle-password"></i>
+                    </div>
+                </div>
+
+                <button type="submit" class="signin-btn">
+                    Sign Up
+                </button>
+
+                <p id="signup-message"></p>
+
+            </form>
+
+            <p class="signup-link">
+                Already have an account?
+                <a href="signup.html">Sign In</a>
+            </p>
+
+            <a href="index.html" class="back-home">
+                <i class="ri-arrow-left-line"></i>
+                Back to Home
+            </a>
+
+        </div>
+
+    </section>
+    <script src="signup.js"></script>
+
+</body>
+</html>
